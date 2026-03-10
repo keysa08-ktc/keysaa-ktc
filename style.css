@@ -1,0 +1,67 @@
+body{
+    font-family: Arial;
+    margin:0;
+    background:#f2f2f2;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 50px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:black;
+}
+
+.home{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:50px;
+}
+
+.foto{
+    width:300px;
+    border-radius:50%;
+    margin-right:50px;
+}
+
+.text h1{
+    font-size:40px;
+}
+
+.menu{
+    margin-top:20px;
+}
+
+.btn{
+    padding:15px 25px;
+    border-radius:50px;
+    text-decoration:none;
+    color:black;
+    margin-right:10px;
+}
+
+.about{
+    background:#9ed36a;
+}
+
+.hoby{
+    background:#7ec8c8;
+}
+
+section{
+    padding:50px;
+    text-align:center;
+}
